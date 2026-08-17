@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ritwik Patil | Full-Stack Developer & CSE Student</title>
+  <meta name="description" content="Official portfolio of Ritwik Patil - Third-year CSE Student, Python, ML/IoT & Full-Stack Developer.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+  <!-- Background Animated Gradient Orbs -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+
+  <!-- Top Navigation Bar -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">&lt;/&gt;</span>
+        <span class="logo-text">Ritwik<span class="highlight">Patil</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="btn-icon" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+
+        <!-- Resume Modal Trigger -->
+        <button class="btn btn-sm btn-outline" id="open-resume-btn">
+          <i class="fas fa-file-alt"></i> Resume
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section section" id="home">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span> Available for Developer Roles & Internships
+          </div>
+          
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Ritwik Patil</span>
+          </h1>
+
+          <div class="typing-wrapper">
+            <span class="typing-prefix">I am a </span>
+            <span id="typing-text" class="typing-text"></span>
+            <span class="cursor">&nbsp;</span>
+          </div>
+
+          <p class="hero-description">
+            Third-year Computer Science and Engineering student at Tontadarya College of Engineering. 
+            Passionate about building efficient, user-friendly software applications with <strong>Python</strong>, 
+            <strong>Full-Stack Web</strong>, and <strong>Machine Learning / IoT</strong>.
+          </p>
+
+          <!-- Quick Contact Links -->
+          <div class="quick-contact-pills">
+            <a href="mailto:rritwikpatil11@gmail.com" class="pill">
+              <i class="fas fa-envelope"></i> rritwikpatil11@gmail.com
+            </a>
+            <a href="tel:+918310254186" class="pill">
+              <i class="fas fa-phone"></i> +91 8310254186
+            </a>
+            <span class="pill">
+              <i class="fas fa-map-marker-alt"></i> Karnataka, India
+            </span>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-laptop-code"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fas fa-paper-plane"></i> Contact Me
+            </a>
+            <button class="btn btn-outline" id="hero-resume-btn">
+              <i class="fas fa-download"></i> ATS Resume
+            </button>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials">
+            <span class="social-label">Connect:</span>
+            <a href="https://github.com/ritwikpatil" target="_blank" rel="noreferrer" class="social-icon" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/ritwikpatil" target="_blank" rel="noreferrer" class="social-icon" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:rritwikpatil11@gmail.com" class="social-icon" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card">
+            <div class="avatar-glow"></div>
+            <div class="avatar-inner">
+              <div class="avatar-badge">RP</div>
+              <div class="code-card">
+                <div class="code-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="file-name">developer.py</span>
+                </div>
+                <pre class="code-body"><code><span class="keyword">class</span> <span class="class-name">RitwikPatil</span>:
+  <span class="keyword">def</span> <span class="func">__init__</span>(self):
+    self.role = <span class="string">"Full-Stack & ML Dev"</span>
+    self.college = <span class="string">"TCE Gadag (BE CSE)"</span>
+    self.cgpa = <span class="number">7.8</span>
+    self.status = <span class="string">"Ready to innovate"</span>
+
+  <span class="keyword">def</span> <span class="func">get_skills</span>(self):
+    <span class="keyword">return</span> [<span class="string">"Python"</span>, <span class="string">"Node.js"</span>, 
+            <span class="string">"MySQL"</span>, <span class="string">"DSA"</span>, <span class="string">"IoT"</span>]</code></pre>
+              </div>
+            </div>
+            <!-- Floating stat badges -->
+            <div class="floating-chip chip-top">
+              <i class="fas fa-code-branch"></i> Git & GitHub
+            </div>
+            <div class="floating-chip chip-bottom">
+              <i class="fas fa-database"></i> MySQL & SQLite
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Get to know me</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-col">
+            <h3 class="about-heading">Passionate fresher eager to engineer real-world software solutions</h3>
+            <p class="about-para">
+              I am a third-year Computer Science and Engineering student at <strong>Tontadarya College of Engineering, Gadag</strong> (2023 – 2027) with a solid foundation in <strong>Python, C, and C++</strong>, alongside hands-on experience in <strong>MySQL, Git, object-oriented design</strong>, and <strong>full-stack development</strong>.
+            </p>
+            <p class="about-para">
+              My technical journey includes developing an autonomous machine-learning powered IoT energy monitoring framework, architecting relational database systems, and building robust web applications. I thrive in collaborative environments and am actively seeking opportunities to contribute to dynamic software development teams.
+            </p>
+
+            <!-- Soft Skills Cloud -->
+            <div class="soft-skills-container">
+              <h4 class="sub-heading"><i class="fas fa-star text-accent"></i> Core Strengths & Soft Skills:</h4>
+              <div class="soft-skills-tags">
+                <span class="tag"><i class="fas fa-bolt"></i> Quick Learner</span>
+                <span class="tag"><i class="fas fa-users"></i> Team Collaboration</span>
+                <span class="tag"><i class="fas fa-puzzle-piece"></i> Problem Solving</span>
+                <span class="tag"><i class="fas fa-search"></i> Attention to Detail</span>
+                <span class="tag"><i class="fas fa-clock"></i> Time Management</span>
+                <span class="tag"><i class="fas fa-sync-alt"></i> Adaptability</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stats Cards -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+              <div class="stat-value">7.8 / 10</div>
+              <div class="stat-label">B.E. CSE CGPA</div>
+              <div class="stat-sub">TCE Gadag (2023 - 2027)</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-laptop-code"></i></div>
+              <div class="stat-value" id="stats-projects-count">4+</div>
+              <div class="stat-label">Projects Built</div>
+              <div class="stat-sub">ML, IoT & Full-Stack</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+              <div class="stat-value" id="stats-certs-count">4</div>
+              <div class="stat-label">Certifications</div>
+              <div class="stat-sub">Infosys, AI & Tech</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+              <div class="stat-value" id="stats-skills-count">16+</div>
+              <div class="stat-label">Technical Skills</div>
+              <div class="stat-sub">Languages, DB & Tools</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills-section section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Technical Proficiency</span>
+          <h2 class="section-title">Skills & Technologies</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <!-- Skills Filter Tabs -->
+        <div class="skills-tabs" id="skills-tabs">
+          <button class="tab-btn active" data-category="All">All Skills</button>
+          <button class="tab-btn" data-category="Programming Languages">Languages</button>
+          <button class="tab-btn" data-category="Frontend">Frontend</button>
+          <button class="tab-btn" data-category="Databases">Databases</button>
+          <button class="tab-btn" data-category="Tools & Technologies">Tools & Tech</button>
+          <button class="tab-btn" data-category="Core Concepts">Core CS</button>
+        </div>
+
+        <!-- Skills Grid (populated via API) -->
+        <div class="skills-grid" id="skills-grid">
+          <div class="loading-state">
+            <i class="fas fa-spinner fa-spin"></i> Loading skills from database...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects-section section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div class="header-with-action">
+            <div>
+              <span class="section-subtitle">Featured Work</span>
+              <h2 class="section-title">Projects Showcase</h2>
+              <div class="title-bar"></div>
+            </div>
+            <button class="btn btn-sm btn-primary" id="open-add-project-btn">
+              <i class="fas fa-plus"></i> Add Project
+            </button>
+          </div>
+        </div>
+
+        <!-- Projects Controls: Search & Category Filter -->
+        <div class="projects-controls">
+          <div class="search-box">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="project-search" placeholder="Search projects by name, keyword or tech stack...">
+            <button id="clear-search" class="clear-btn" style="display:none;"><i class="fas fa-times"></i></button>
+          </div>
+
+          <div class="project-filter-chips" id="project-filters">
+            <button class="chip-btn active" data-category="All">All</button>
+            <button class="chip-btn" data-category="AI / ML & IoT">AI / ML & IoT</button>
+            <button class="chip-btn" data-category="Full-Stack Web">Full-Stack Web</button>
+            <button class="chip-btn" data-category="DBMS & Software Dev">DBMS & Core Dev</button>
+            <button class="chip-btn" data-category="Algorithms & Core CS">DSA & Algorithms</button>
+          </div>
+        </div>
+
+        <!-- Projects Grid (Loaded from REST API) -->
+        <div class="projects-grid" id="projects-grid">
+          <div class="loading-state">
+            <i class="fas fa-spinner fa-spin"></i> Loading projects from database...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & TIMELINE SECTION -->
+    <section class="education-section section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Academic Journey</span>
+          <h2 class="section-title">Education & Milestones</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <!-- Timeline Container -->
+        <div class="timeline" id="education-timeline">
+          <div class="loading-state">
+            <i class="fas fa-spinner fa-spin"></i> Loading education history...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & ACHIEVEMENTS SECTION -->
+    <section class="certifications-section section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Credentials & Recognition</span>
+          <h2 class="section-title">Certifications & Achievements</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="certifications-grid" id="certifications-grid">
+          <div class="loading-state">
+            <i class="fas fa-spinner fa-spin"></i> Loading certifications...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details -->
+          <div class="contact-info-card">
+            <h3>Let's discuss opportunities & collaborations!</h3>
+            <p class="contact-desc">
+              Whether you have a job opportunity, a freelance project, or just want to discuss technology, my inbox is always open.
+            </p>
+
+            <div class="contact-details-list">
+              <div class="contact-item">
+                <div class="item-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <div class="item-label">Email</div>
+                  <a href="mailto:rritwikpatil11@gmail.com" class="item-val">rritwikpatil11@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="item-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <div class="item-label">Phone</div>
+                  <a href="tel:+918310254186" class="item-val">+91 8310254186</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="item-icon"><i class="fab fa-linkedin-in"></i></div>
+                <div>
+                  <div class="item-label">LinkedIn</div>
+                  <a href="https://linkedin.com/in/ritwikpatil" target="_blank" class="item-val">linkedin.com/in/ritwikpatil</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="item-icon"><i class="fab fa-github"></i></div>
+                <div>
+                  <div class="item-label">GitHub</div>
+                  <a href="https://github.com/ritwikpatil" target="_blank" class="item-val">github.com/ritwikpatil</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <div class="item-label">Location</div>
+                  <span class="item-val">Karnataka, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Inbox quick view modal trigger -->
+            <div class="inbox-status">
+              <i class="fas fa-database text-accent"></i>
+              <span>All messages are securely saved in SQLite backend database.</span>
+            </div>
+          </div>
+
+          <!-- Right: Live Working Contact Form -->
+          <div class="contact-form-card">
+            <h3 class="form-title">Send a Message</h3>
+            
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Your Name <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fas fa-user input-icon"></i>
+                  <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Your Email <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fas fa-envelope input-icon"></i>
+                  <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-tag input-icon"></i>
+                  <input type="text" id="contact-subject" name="subject" placeholder="Project Opportunity / Hello">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+                <span class="btn-loader" style="display: none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+              </button>
+
+              <div id="form-feedback" class="form-feedback" style="display: none;"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <p class="copyright">
+          &copy; <span id="current-year"></span> <strong>Ritwik Patil</strong>. Built with Node.js, Express & SQLite.
+        </p>
+      </div>
+      <div class="footer-right">
+        <a href="#home" class="back-to-top" title="Back to top">
+          <i class="fas fa-arrow-up"></i> Top
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS ================= -->
+
+  <!-- 1. PROJECT DEEP DIVE MODAL -->
+  <div class="modal" id="project-modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span id="modal-project-icon" class="modal-icon">⚡</span>
+          <div>
+            <h3 id="modal-project-title" class="modal-title">Project Title</h3>
+            <span id="modal-project-category" class="modal-badge">Category</span>
+          </div>
+        </div>
+        <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-project-description" class="modal-desc"></p>
+        
+        <h4 class="modal-section-title"><i class="fas fa-check-circle text-accent"></i> Key Highlights & Achievements:</h4>
+        <ul id="modal-project-bullets" class="modal-bullets"></ul>
+
+        <h4 class="modal-section-title"><i class="fas fa-tools text-accent"></i> Tech Stack & Architecture:</h4>
+        <div id="modal-project-tags" class="modal-tags"></div>
+      </div>
+      <div class="modal-footer">
+        <a id="modal-project-github" href="#" target="_blank" class="btn btn-sm btn-outline">
+          <i class="fab fa-github"></i> View GitHub Code
+        </a>
+        <button class="btn btn-sm btn-secondary" id="modal-dismiss-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. ADD PROJECT MODAL (Dynamic Database CRUD) -->
+  <div class="modal" id="add-project-modal" aria-hidden="true">
+    <div class="modal-backdrop" id="add-project-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title"><i class="fas fa-plus-circle text-accent"></i> Add New Project to Database</h3>
+        <button class="modal-close" id="add-project-close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="add-project-form">
+          <div class="form-group">
+            <label>Project Title <span class="required">*</span></label>
+            <input type="text" id="new-p-title" required placeholder="e.g. AI Autonomous Rover">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Category</label>
+              <select id="new-p-category">
+                <option value="AI / ML & IoT">AI / ML & IoT</option>
+                <option value="Full-Stack Web">Full-Stack Web</option>
+                <option value="DBMS & Software Dev">DBMS & Software Dev</option>
+                <option value="Algorithms & Core CS">Algorithms & Core CS</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Icon Emoji</label>
+              <input type="text" id="new-p-icon" value="🚀" maxlength="4">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Tech Stack Tags (Comma-separated)</label>
+            <input type="text" id="new-p-tags" placeholder="Python, PyTorch, OpenCV, Flask">
+          </div>
+          <div class="form-group">
+            <label>Description <span class="required">*</span></label>
+            <textarea id="new-p-desc" rows="2" required placeholder="High-level description of the project..."></textarea>
+          </div>
+          <div class="form-group">
+            <label>Bullet Points (One bullet per line)</label>
+            <textarea id="new-p-bullets" rows="3" placeholder="Designed autonomous navigation module...&#10;Reduced latency by 40%..."></textarea>
+          </div>
+          <div class="form-group">
+            <label>GitHub Repository URL</label>
+            <input type="url" id="new-p-github" placeholder="https://github.com/ritwikpatil/my-project">
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="save-project-btn">
+            <i class="fas fa-save"></i> Save Project to SQLite DB
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. INTERACTIVE ATS RESUME MODAL -->
+  <div class="modal" id="resume-modal" aria-hidden="true">
+    <div class="modal-backdrop" id="resume-backdrop"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title"><i class="fas fa-file-alt text-accent"></i> Ritwik Patil - Curriculum Vitae</h3>
+        <div class="header-actions">
+          <button class="btn btn-sm btn-primary" onclick="window.print()">
+            <i class="fas fa-print"></i> Print / Save PDF
+          </button>
+          <button class="modal-close" id="resume-close">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body printable-resume">
+        <!-- ATS Clean Resume Layout -->
+        <div class="resume-paper">
+          <div class="resume-header">
+            <h1 class="r-name">RITWIK PATIL</h1>
+            <div class="r-contact">
+              <span><i class="fas fa-phone"></i> +91 8310254186</span> — 
+              <span><i class="fas fa-envelope"></i> rritwikpatil11@gmail.com</span> — 
+              <span><i class="fab fa-linkedin"></i> linkedin.com/in/ritwikpatil</span> — 
+              <span><i class="fab fa-github"></i> github.com/ritwikpatil</span>
+            </div>
+          </div>
+
+          <div class="r-section">
+            <h2 class="r-heading">PROFESSIONAL SUMMARY</h2>
+            <div class="r-line"></div>
+            <p class="r-text">
+              Third-year Computer Science and Engineering student with a strong foundation in Python, C, and C++, alongside hands-on experience with MySQL, Git, and object-oriented design. Passionate about building efficient, user-friendly software applications and eager to contribute to real-world software development projects as a fresher.
+            </p>
+          </div>
+
+          <div class="r-section">
+            <h2 class="r-heading">EDUCATION</h2>
+            <div class="r-line"></div>
+            
+            <div class="r-entry">
+              <div class="r-row">
+                <strong>Tontadarya College of Engineering, Gadag – Karnataka</strong>
+                <span class="r-date">2023 – 2027</span>
+              </div>
+              <div class="r-row">
+                <span>Bachelor of Engineering, Computer Science and Engineering</span>
+                <strong>CGPA: 7.8 / 10.0</strong>
+              </div>
+            </div>
+
+            <div class="r-entry">
+              <div class="r-row">
+                <strong>Konnur Science PU College Yallatti, Bagalkot – Karnataka</strong>
+                <span class="r-date">2022 – 2023</span>
+              </div>
+              <div class="r-row">
+                <span>Higher Secondary Certificate (HSC / 12th)</span>
+                <span>Percentage: 78%</span>
+              </div>
+            </div>
+
+            <div class="r-entry">
+              <div class="r-row">
+                <strong>Hem Vem English Medium School, Lokapur – Karnataka</strong>
+                <span class="r-date">2020 – 2021</span>
+              </div>
+              <div class="r-row">
+                <span>Secondary School Leaving Certificate (SSLC / 10th)</span>
+                <span>Percentage: 68%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="r-section">
+            <h2 class="r-heading">TECHNICAL SKILLS</h2>
+            <div class="r-line"></div>
+            <p class="r-text"><strong>Programming Languages:</strong> Python, C, C++</p>
+            <p class="r-text"><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
+            <p class="r-text"><strong>Databases:</strong> MySQL, SQLite</p>
+            <p class="r-text"><strong>Tools & Technologies:</strong> Git, GitHub, VS Code, Node.js/Express</p>
+            <p class="r-text"><strong>Core Concepts:</strong> Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), DBMS, Operating Systems</p>
+          </div>
+
+          <div class="r-section">
+            <h2 class="r-heading">PROJECTS</h2>
+            <div class="r-line"></div>
+            <div class="r-entry">
+              <div class="r-row">
+                <strong>Smart Energy Efficiency Framework with ML-Based Object Tracking</strong>
+                <span class="r-italic">Python, Machine Learning, IoT</span>
+              </div>
+              <ul class="r-bullets">
+                <li>Designed a fully autonomous system that eliminates manual intervention in monitoring and managing appliance-level energy consumption using real-time ML-based object detection.</li>
+                <li>Implemented activity detection algorithms that improved recognition accuracy and significantly reduced false appliance-switching events, ensuring stable and reliable system operation.</li>
+                <li>Integrated an automated notification and alert module that dispatches real-time alerts to the host upon detecting anomalous energy usage, enabling prompt corrective action.</li>
+                <li>Developed a user-friendly web interface to visualize energy metrics and system activity, enhancing usability for non-technical users.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="r-section">
+            <h2 class="r-heading">INTERNSHIP / EXPERIENCE</h2>
+            <div class="r-line"></div>
+            <p class="r-text r-italic">No formal internship experience yet – actively seeking opportunities to apply academic skills in a professional environment.</p>
+          </div>
+
+          <div class="r-section">
+            <h2 class="r-heading">CERTIFICATIONS</h2>
+            <div class="r-line"></div>
+            <ul class="r-bullets">
+              <li><strong>Python Programming</strong> – AI for Techies (Completion Certificate)</li>
+              <li><strong>Data Structures & Algorithms</strong> – Infosys Springboard</li>
+              <li><strong>Be 10x AI Workshop</strong> – Participant Certificate</li>
+            </ul>
+          </div>
+
+          <div class="r-section">
+            <h2 class="r-heading">ACHIEVEMENTS & ACTIVITIES</h2>
+            <div class="r-line"></div>
+            <ul class="r-bullets">
+              <li>Participated in a college-level Tech Competition, demonstrating problem-solving and technical aptitude in a competitive academic environment.</li>
+              <li>Completed the Be 10x AI Workshop, gaining hands-on exposure to modern AI tools and productivity frameworks.</li>
+            </ul>
+          </div>
+
+          <div class="r-section">
+            <h2 class="r-heading">SOFT SKILLS</h2>
+            <div class="r-line"></div>
+            <p class="r-text">Quick Learner — Team Collaboration — Problem Solving — Attention to Detail — Time Management — Adaptability</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="/js/api.js"></script>
+  <script src="/js/projects.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
